@@ -251,12 +251,6 @@ Connection to ayush port 443 [tcp/https] succeeded!
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TRONxLegend/TRONxLegend/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TRONxLegend/TRONxLegend/output/github-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/TRONxLegend/TRONxLegend/output/github-snake-dark.svg" />
-</picture>
-
 <sub><code>[Process completed with exit code 0]</code> — thanks for reading the source 👾</sub>
 
 </div>
