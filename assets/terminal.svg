@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="420" viewBox="0 0 860 420">
+  <style>
+    .t   { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace; font-size: 15px; }
+    .p   { fill: #00F0FF; font-weight: 700; }
+    .c   { fill: #E6EDF3; }
+    .o   { fill: #8B949E; }
+    .k   { fill: #00F0FF; }
+    .v   { fill: #E6EDF3; }
+    .g   { fill: #3FB950; font-weight: 700; }
+    .y   { fill: #FF9900; }
+    .ttl { font-family: 'JetBrains Mono',Consolas,monospace; font-size: 13px; fill: #8B949E; }
+  </style>
+
+  <defs>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00F0FF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#003B46" stop-opacity="0.9"/>
+    </linearGradient>
+
+    <!-- one clip per line: width grows 0 → full to "type" the line -->
+    <clipPath id="c1"><rect x="0" y="52"  height="28" width="0"><animate attributeName="width" from="0" to="860" begin="0.5s" dur="1.4s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c2"><rect x="0" y="80"  height="28" width="0"><animate attributeName="width" from="0" to="860" begin="2.1s" dur="0.05s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c3"><rect x="0" y="120" height="28" width="0"><animate attributeName="width" from="0" to="860" begin="2.7s" dur="1.0s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c4"><rect x="0" y="148" height="28" width="0"><animate attributeName="width" from="0" to="860" begin="3.8s" dur="0.05s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c5"><rect x="0" y="176" height="28" width="0"><animate attributeName="width" from="0" to="860" begin="3.95s" dur="0.05s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c6"><rect x="0" y="204" height="28" width="0"><animate attributeName="width" from="0" to="860" begin="4.1s" dur="0.05s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c7"><rect x="0" y="232" height="28" width="0"><animate attributeName="width" from="0" to="860" begin="4.25s" dur="0.05s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c8"><rect x="0" y="260" height="28" width="0"><animate attributeName="width" from="0" to="860" begin="4.4s" dur="0.05s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c9"><rect x="0" y="300" height="28" width="0"><animate attributeName="width" from="0" to="860" begin="5.0s" dur="1.5s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c10"><rect x="0" y="328" height="28" width="0"><animate attributeName="width" from="0" to="860" begin="6.9s" dur="1.6s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c11"><rect x="0" y="368" height="28" width="0"><animate attributeName="width" from="0" to="860" begin="8.8s" dur="0.05s" fill="freeze"/></rect></clipPath>
+  </defs>
+
+  <!-- window -->
+  <rect x="1" y="1" width="858" height="418" rx="12" fill="#0D1117" stroke="#00F0FF" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="1" y="1" width="858" height="36" rx="12" fill="#161B22"/>
+  <rect x="1" y="25" width="858" height="12" fill="#161B22"/>
+  <rect x="1" y="36" width="858" height="2" fill="url(#glow)"/>
+  <circle cx="22" cy="19" r="6" fill="#FF5F56"/>
+  <circle cx="42" cy="19" r="6" fill="#FFBD2E"/>
+  <circle cx="62" cy="19" r="6" fill="#27C93F"/>
+  <text x="430" y="23" text-anchor="middle" class="ttl">ayush@hirestar: ~ — zsh — 120×32</text>
+
+  <!-- 1 -->
+  <g clip-path="url(#c1)"><text x="24" y="72" class="t"><tspan class="p">❯ </tspan><tspan class="c">ssh ayush@hirestar.io</tspan></text></g>
+  <!-- 2 -->
+  <g clip-path="url(#c2)"><text x="24" y="100" class="t o">  Connected. Welcome back, SDE-1. Last login: today, probably 2 AM.</text></g>
+  <!-- 3 -->
+  <g clip-path="url(#c3)"><text x="24" y="140" class="t"><tspan class="p">❯ </tspan><tspan class="c">cat ~/.profile</tspan></text></g>
+  <!-- 4-8 -->
+  <g clip-path="url(#c4)"><text x="24" y="168" class="t"><tspan class="k">  name     </tspan><tspan class="v">Ayush Singh  (@TRONxLegend)</tspan></text></g>
+  <g clip-path="url(#c5)"><text x="24" y="196" class="t"><tspan class="k">  role     </tspan><tspan class="v">Full Stack Developer · SDE-1</tspan></text></g>
+  <g clip-path="url(#c6)"><text x="24" y="224" class="t"><tspan class="k">  company  </tspan><tspan class="v">Hirestar.io</tspan></text></g>
+  <g clip-path="url(#c7)"><text x="24" y="252" class="t"><tspan class="k">  stack    </tspan><tspan class="v">React · Node.js · MongoDB · MySQL · Docker · Kubernetes</tspan></text></g>
+  <g clip-path="url(#c8)"><text x="24" y="280" class="t"><tspan class="k">  learning </tspan><tspan class="y">AWS ▓▓▓▓▓▓░░░░ in progress</tspan></text></g>
+  <!-- 9 -->
+  <g clip-path="url(#c9)"><text x="24" y="320" class="t"><tspan class="p">❯ </tspan><tspan class="c">./deploy.sh --env=production</tspan></text></g>
+  <!-- 10 -->
+  <g clip-path="url(#c10)"><text x="24" y="348" class="t"><tspan class="o">  build </tspan><tspan class="g">✓</tspan><tspan class="o">   test </tspan><tspan class="g">✓</tspan><tspan class="o">   docker </tspan><tspan class="g">✓</tspan><tspan class="o">   k8s </tspan><tspan class="g">✓</tspan><tspan class="o">   →  </tspan><tspan class="g">LIVE IN PRODUCTION</tspan></text></g>
+  <!-- 11 -->
+  <g clip-path="url(#c11)">
+    <text x="24" y="388" class="t"><tspan class="p">❯ </tspan></text>
+    <rect x="44" y="373" width="9" height="19" fill="#00F0FF">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
