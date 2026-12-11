@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./assets/header.svg" width="100%" alt="Ayush Singh — Full Stack Developer, SDE-1 @ Hirestar.io"/>
+
 <img src="./assets/terminal.svg" width="100%" alt="ayush terminal"/>
 
 <img src="https://img.shields.io/badge/role-SDE--1-00F0FF?style=flat-square&labelColor=000000" />
@@ -232,6 +234,12 @@ Connection to ayush port 443 [tcp/https] succeeded!
 <a href="mailto:ayush.singh.csbs22@ggits.net"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=00F0FF" /></a>
 
 </details>
+
+<br/>
+
+### `$ jenkins build ship-to-prod --follow`
+
+<img src="./assets/pipeline.svg" width="100%" alt="live CI/CD pipeline"/>
 
 <br/>
 
