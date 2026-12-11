@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="240" viewBox="0 0 860 240">
+  <style>
+    .mono { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace; }
+    .name { font-size: 66px; font-weight: 800; letter-spacing: 8px; }
+    .hud  { font-size: 12px; fill: #00F0FF; fill-opacity: 0.75; letter-spacing: 1px; }
+    .sub  { font-size: 16px; fill: #C9D1D9; letter-spacing: 2px; }
+  </style>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000000"/>
+      <stop offset="0.7" stop-color="#03141A"/>
+      <stop offset="1" stop-color="#052A33"/>
+    </linearGradient>
+    <linearGradient id="horizon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#00F0FF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#00F0FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00F0FF" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#00F0FF" stop-opacity="0.6"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000000" fill-opacity="0.35"/>
+    </pattern>
+    <filter id="neon" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="floor"><rect x="0" y="172" width="860" height="68"/></clipPath>
+    <clipPath id="frame"><rect x="1" y="1" width="858" height="238" rx="12"/></clipPath>
+
+    <!-- glitch slices -->
+    <clipPath id="sliceA"><rect x="0" y="60" width="860" height="14">
+      <animate attributeName="y" values="60;92;48;80;66" dur="0.4s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="sliceB"><rect x="0" y="86" width="860" height="10">
+      <animate attributeName="y" values="86;54;100;70;86" dur="0.3s" repeatCount="indefinite"/>
+    </rect></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="860" height="240" fill="url(#sky)"/>
+
+    <!-- perspective floor: converging verticals -->
+    <g clip-path="url(#floor)" stroke="url(#fade)" stroke-width="1">
+      <line x1="430" y1="172" x2="-470" y2="240"/>
+      <line x1="430" y1="172" x2="-290" y2="240"/>
+      <line x1="430" y1="172" x2="-110" y2="240"/>
+      <line x1="430" y1="172" x2="70"   y2="240"/>
+      <line x1="430" y1="172" x2="250"  y2="240"/>
+      <line x1="430" y1="172" x2="430"  y2="240"/>
+      <line x1="430" y1="172" x2="610"  y2="240"/>
+      <line x1="430" y1="172" x2="790"  y2="240"/>
+      <line x1="430" y1="172" x2="970"  y2="240"/>
+      <line x1="430" y1="172" x2="1150" y2="240"/>
+      <line x1="430" y1="172" x2="1330" y2="240"/>
+    </g>
+    <!-- perspective floor: horizontals rushing toward the viewer -->
+    <g clip-path="url(#floor)" stroke="#00F0FF" stroke-width="1">
+      <line x1="0" x2="860" y1="172" y2="172" stroke-opacity="0.5"><animate attributeName="y1" values="172;240" keySplines="0.7 0 1 1" calcMode="spline" keyTimes="0;1" dur="2.4s" begin="0s" repeatCount="indefinite"/><animate attributeName="y2" values="172;240" keySplines="0.7 0 1 1" calcMode="spline" keyTimes="0;1" dur="2.4s" begin="0s" repeatCount="indefinite"/></line>
+      <line x1="0" x2="860" y1="172" y2="172" stroke-opacity="0.5"><animate attributeName="y1" values="172;240" keySplines="0.7 0 1 1" calcMode="spline" keyTimes="0;1" dur="2.4s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="y2" values="172;240" keySplines="0.7 0 1 1" calcMode="spline" keyTimes="0;1" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></line>
+      <line x1="0" x2="860" y1="172" y2="172" stroke-opacity="0.5"><animate attributeName="y1" values="172;240" keySplines="0.7 0 1 1" calcMode="spline" keyTimes="0;1" dur="2.4s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="y2" values="172;240" keySplines="0.7 0 1 1" calcMode="spline" keyTimes="0;1" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></line>
+      <line x1="0" x2="860" y1="172" y2="172" stroke-opacity="0.5"><animate attributeName="y1" values="172;240" keySplines="0.7 0 1 1" calcMode="spline" keyTimes="0;1" dur="2.4s" begin="1.8s" repeatCount="indefinite"/><animate attributeName="y2" values="172;240" keySplines="0.7 0 1 1" calcMode="spline" keyTimes="0;1" dur="2.4s" begin="1.8s" repeatCount="indefinite"/></line>
+    </g>
+    <rect x="0" y="171" width="860" height="2" fill="url(#horizon)" filter="url(#neon)"/>
+
+    <!-- HUD corners -->
+    <g class="mono hud">
+      <circle cx="26" cy="26" r="4" fill="#3FB950"><animate attributeName="opacity" values="1;0.2;1" dur="1.4s" repeatCount="indefinite"/></circle>
+      <text x="38" y="30">SYS::ONLINE</text>
+      <text x="836" y="30" text-anchor="end">TRONxLegend // v2026.12</text>
+      <path d="M14 44 V14 H44" fill="none" stroke="#00F0FF" stroke-opacity="0.6"/>
+      <path d="M846 44 V14 H816" fill="none" stroke="#00F0FF" stroke-opacity="0.6"/>
+    </g>
+
+    <!-- NAME: glow base -->
+    <text x="430" y="112" text-anchor="middle" class="mono name" fill="#00F0FF" filter="url(#neon)">AYUSH SINGH</text>
+    <text x="430" y="112" text-anchor="middle" class="mono name" fill="#E6FDFF">AYUSH SINGH</text>
+
+    <!-- NAME: glitch layers (appear in short bursts) -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;0;1;0" keyTimes="0;0.70;0.74;0.78;0.82" calcMode="discrete" dur="4s" repeatCount="indefinite"/>
+      <g clip-path="url(#sliceA)">
+        <text x="430" y="112" text-anchor="middle" class="mono name" fill="#FF0055">AYUSH SINGH
+          <animate attributeName="x" values="424;438;420;434" dur="0.25s" calcMode="discrete" repeatCount="indefinite"/></text>
+      </g>
+      <g clip-path="url(#sliceB)">
+        <text x="430" y="112" text-anchor="middle" class="mono name" fill="#00F0FF">AYUSH SINGH
+          <animate attributeName="x" values="440;422;436;426" dur="0.2s" calcMode="discrete" repeatCount="indefinite"/></text>
+      </g>
+    </g>
+
+    <!-- subtitle -->
+    <text x="430" y="150" text-anchor="middle" class="mono sub">FULL STACK DEVELOPER  <tspan fill="#00F0FF">//</tspan>  SDE-1 @ HIRESTAR.IO</text>
+
+    <!-- scanlines + sweeping light -->
+    <rect width="860" height="240" fill="url(#scan)"/>
+    <rect x="0" y="-40" width="860" height="40" fill="#00F0FF" fill-opacity="0.05">
+      <animate attributeName="y" values="-40;240" dur="5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="1" y="1" width="858" height="238" rx="12" fill="none" stroke="#00F0FF" stroke-opacity="0.35" stroke-width="1.5"/>
+</svg>

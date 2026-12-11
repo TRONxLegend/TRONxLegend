@@ -17,7 +17,6 @@
       <stop offset="1" stop-color="#003B46" stop-opacity="0.9"/>
     </linearGradient>
 
-    <!-- one clip per line: width grows 0 → full to "type" the line -->
     <clipPath id="c1"><rect x="0" y="52"  height="28" width="0"><animate attributeName="width" from="0" to="860" begin="0.5s" dur="1.4s" fill="freeze"/></rect></clipPath>
     <clipPath id="c2"><rect x="0" y="80"  height="28" width="0"><animate attributeName="width" from="0" to="860" begin="2.1s" dur="0.05s" fill="freeze"/></rect></clipPath>
     <clipPath id="c3"><rect x="0" y="120" height="28" width="0"><animate attributeName="width" from="0" to="860" begin="2.7s" dur="1.0s" fill="freeze"/></rect></clipPath>
@@ -42,24 +41,57 @@
   <text x="430" y="23" text-anchor="middle" class="ttl">ayush@hirestar: ~ — zsh — 120×32</text>
 
   <!-- 1 -->
-  <g clip-path="url(#c1)"><text x="24" y="72" class="t"><tspan class="p">❯ </tspan><tspan class="c">ssh ayush@hirestar.io</tspan></text></g>
+  <g clip-path="url(#c1)">
+    <text x="24" y="72" class="t p">❯</text>
+    <text x="44" y="72" class="t c">ssh ayush@hirestar.io</text>
+  </g>
   <!-- 2 -->
-  <g clip-path="url(#c2)"><text x="24" y="100" class="t o">  Connected. Welcome back, SDE-1. Last login: today, probably 2 AM.</text></g>
+  <g clip-path="url(#c2)"><text x="44" y="100" class="t o">Connected. Welcome back, SDE-1. Last login: today, probably 2 AM.</text></g>
   <!-- 3 -->
-  <g clip-path="url(#c3)"><text x="24" y="140" class="t"><tspan class="p">❯ </tspan><tspan class="c">cat ~/.profile</tspan></text></g>
-  <!-- 4-8 -->
-  <g clip-path="url(#c4)"><text x="24" y="168" class="t"><tspan class="k">  name     </tspan><tspan class="v">Ayush Singh  (@TRONxLegend)</tspan></text></g>
-  <g clip-path="url(#c5)"><text x="24" y="196" class="t"><tspan class="k">  role     </tspan><tspan class="v">Full Stack Developer · SDE-1</tspan></text></g>
-  <g clip-path="url(#c6)"><text x="24" y="224" class="t"><tspan class="k">  company  </tspan><tspan class="v">Hirestar.io</tspan></text></g>
-  <g clip-path="url(#c7)"><text x="24" y="252" class="t"><tspan class="k">  stack    </tspan><tspan class="v">React · Node.js · MongoDB · MySQL · Docker · Kubernetes</tspan></text></g>
-  <g clip-path="url(#c8)"><text x="24" y="280" class="t"><tspan class="k">  learning </tspan><tspan class="y">AWS ▓▓▓▓▓▓░░░░ in progress</tspan></text></g>
+  <g clip-path="url(#c3)">
+    <text x="24" y="140" class="t p">❯</text>
+    <text x="44" y="140" class="t c">cat ~/.profile</text>
+  </g>
+  <!-- 4-8 : fixed key/value columns -->
+  <g clip-path="url(#c4)"><text x="44" y="168" class="t k">name</text><text x="140" y="168" class="t v">Ayush Singh (@TRONxLegend)</text></g>
+  <g clip-path="url(#c5)"><text x="44" y="196" class="t k">role</text><text x="140" y="196" class="t v">Full Stack Developer · SDE-1</text></g>
+  <g clip-path="url(#c6)"><text x="44" y="224" class="t k">company</text><text x="140" y="224" class="t v">Hirestar.io</text></g>
+  <g clip-path="url(#c7)"><text x="44" y="252" class="t k">stack</text><text x="140" y="252" class="t v">React · Node.js · MongoDB · MySQL · Docker · Kubernetes</text></g>
+  <g clip-path="url(#c8)">
+    <text x="44" y="280" class="t k">learning</text>
+    <text x="140" y="280" class="t y">AWS</text>
+    <!-- drawn progress bar: 10 segments -->
+    <g transform="translate(180,268)">
+      <rect x="0"   width="11" height="14" rx="2" fill="#FF9900"/>
+      <rect x="14"  width="11" height="14" rx="2" fill="#FF9900"/>
+      <rect x="28"  width="11" height="14" rx="2" fill="#FF9900"/>
+      <rect x="42"  width="11" height="14" rx="2" fill="#FF9900"/>
+      <rect x="56"  width="11" height="14" rx="2" fill="#FF9900"/>
+      <rect x="70"  width="11" height="14" rx="2" fill="#FF9900"/>
+      <rect x="84"  width="11" height="14" rx="2" fill="#FF9900"><animate attributeName="opacity" values="0.15;1;0.15" dur="1.6s" repeatCount="indefinite"/></rect>
+      <rect x="98"  width="11" height="14" rx="2" fill="none" stroke="#FF9900" stroke-opacity="0.35"/>
+      <rect x="112" width="11" height="14" rx="2" fill="none" stroke="#FF9900" stroke-opacity="0.35"/>
+      <rect x="126" width="11" height="14" rx="2" fill="none" stroke="#FF9900" stroke-opacity="0.35"/>
+    </g>
+    <text x="330" y="280" class="t o">in progress</text>
+  </g>
   <!-- 9 -->
-  <g clip-path="url(#c9)"><text x="24" y="320" class="t"><tspan class="p">❯ </tspan><tspan class="c">./deploy.sh --env=production</tspan></text></g>
-  <!-- 10 -->
-  <g clip-path="url(#c10)"><text x="24" y="348" class="t"><tspan class="o">  build </tspan><tspan class="g">✓</tspan><tspan class="o">   test </tspan><tspan class="g">✓</tspan><tspan class="o">   docker </tspan><tspan class="g">✓</tspan><tspan class="o">   k8s </tspan><tspan class="g">✓</tspan><tspan class="o">   →  </tspan><tspan class="g">LIVE IN PRODUCTION</tspan></text></g>
+  <g clip-path="url(#c9)">
+    <text x="24" y="320" class="t p">❯</text>
+    <text x="44" y="320" class="t c">./deploy.sh --env=production</text>
+  </g>
+  <!-- 10 : fixed positions for each stage -->
+  <g clip-path="url(#c10)" class="t">
+    <text x="44"  y="348" class="o">build</text>  <text x="96"  y="348" class="g">✓</text>
+    <text x="128" y="348" class="o">test</text>   <text x="170" y="348" class="g">✓</text>
+    <text x="202" y="348" class="o">docker</text> <text x="264" y="348" class="g">✓</text>
+    <text x="296" y="348" class="o">k8s</text>    <text x="330" y="348" class="g">✓</text>
+    <text x="364" y="348" class="o">→</text>
+    <text x="390" y="348" class="g">LIVE IN PRODUCTION</text>
+  </g>
   <!-- 11 -->
   <g clip-path="url(#c11)">
-    <text x="24" y="388" class="t"><tspan class="p">❯ </tspan></text>
+    <text x="24" y="388" class="t p">❯</text>
     <rect x="44" y="373" width="9" height="19" fill="#00F0FF">
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
     </rect>

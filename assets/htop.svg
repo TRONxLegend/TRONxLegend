@@ -4,11 +4,10 @@
     .lb { fill: #00F0FF; font-weight: 700; }
     .w  { fill: #E6EDF3; }
     .m  { fill: #8B949E; }
-    .g  { fill: #3FB950; }
-    .y  { fill: #FF9900; }
-    .r  { fill: #FF5F56; }
+    .g  { fill: #3FB950; font-weight: 700; }
+    .y  { fill: #FF9900; font-weight: 700; }
+    .r  { fill: #FF5F56; font-weight: 700; }
     .hd { fill: #000000; font-weight: 700; }
-    .fk { fill: #000000; font-weight: 700; }
   </style>
   <defs>
     <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
@@ -20,59 +19,61 @@
 
   <rect x="1" y="1" width="858" height="378" rx="12" fill="#0D1117" stroke="#00F0FF" stroke-opacity="0.35" stroke-width="1.5"/>
 
-  <!-- meters (left) -->
+  <!-- meters: label | [ | bar | ] -->
   <g class="t">
-    <text x="24" y="38"><tspan class="lb">frontend </tspan><tspan class="w">[</tspan></text>
-    <text x="24" y="62"><tspan class="lb">backend  </tspan><tspan class="w">[</tspan></text>
-    <text x="24" y="86"><tspan class="lb">devops   </tspan><tspan class="w">[</tspan></text>
-    <text x="24" y="110"><tspan class="lb">aws      </tspan><tspan class="w">[</tspan></text>
-    <text x="24" y="134"><tspan class="lb">coffee   </tspan><tspan class="w">[</tspan></text>
-    <text x="420" y="38" class="w">]</text>
-    <text x="420" y="62" class="w">]</text>
-    <text x="420" y="86" class="w">]</text>
-    <text x="420" y="110" class="w">]</text>
-    <text x="420" y="134" class="w">]</text>
+    <text x="24" y="38"  class="lb">frontend</text><text x="110" y="38"  class="w">[</text><text x="420" y="38"  class="w">]</text>
+    <text x="24" y="62"  class="lb">backend</text> <text x="110" y="62"  class="w">[</text><text x="420" y="62"  class="w">]</text>
+    <text x="24" y="86"  class="lb">devops</text>  <text x="110" y="86"  class="w">[</text><text x="420" y="86"  class="w">]</text>
+    <text x="24" y="110" class="lb">aws</text>     <text x="110" y="110" class="w">[</text><text x="420" y="110" class="w">]</text>
+    <text x="24" y="134" class="lb">coffee</text>  <text x="110" y="134" class="w">[</text><text x="420" y="134" class="w">]</text>
   </g>
-  <rect x="122" y="27" height="13" width="200" fill="url(#bar)" rx="2"><animate attributeName="width" values="220;290;250;296;220" dur="3.2s" repeatCount="indefinite"/></rect>
-  <rect x="122" y="51" height="13" width="200" fill="url(#bar)" rx="2"><animate attributeName="width" values="180;260;210;280;180" dur="2.7s" repeatCount="indefinite"/></rect>
-  <rect x="122" y="75" height="13" width="200" fill="url(#bar)" rx="2"><animate attributeName="width" values="200;240;296;230;200" dur="3.6s" repeatCount="indefinite"/></rect>
-  <rect x="122" y="99" height="13" width="200" fill="url(#bar)" rx="2"><animate attributeName="width" values="80;130;170;140;80" dur="4.2s" repeatCount="indefinite"/></rect>
-  <rect x="122" y="123" height="13" width="296" fill="#FF5F56" rx="2"><animate attributeName="opacity" values="1;0.55;1" dur="0.9s" repeatCount="indefinite"/></rect>
+  <rect x="124" y="27"  height="13" width="200" fill="url(#bar)" rx="2"><animate attributeName="width" values="220;280;250;290;220" dur="3.2s" repeatCount="indefinite"/></rect>
+  <rect x="124" y="51"  height="13" width="200" fill="url(#bar)" rx="2"><animate attributeName="width" values="180;260;210;275;180" dur="2.7s" repeatCount="indefinite"/></rect>
+  <rect x="124" y="75"  height="13" width="200" fill="url(#bar)" rx="2"><animate attributeName="width" values="200;240;290;230;200" dur="3.6s" repeatCount="indefinite"/></rect>
+  <rect x="124" y="99"  height="13" width="100" fill="url(#bar)" rx="2"><animate attributeName="width" values="80;130;170;140;80" dur="4.2s" repeatCount="indefinite"/></rect>
+  <rect x="124" y="123" height="13" width="290" fill="#FF5F56" rx="2"><animate attributeName="opacity" values="1;0.55;1" dur="0.9s" repeatCount="indefinite"/></rect>
 
-  <!-- info (right) -->
+  <!-- info -->
   <g class="t">
-    <text x="470" y="38"><tspan class="lb">Host: </tspan><tspan class="w">hirestar.io</tspan></text>
-    <text x="470" y="62"><tspan class="lb">User: </tspan><tspan class="w">ayush  </tspan><tspan class="m">(SDE-1, full stack)</tspan></text>
-    <text x="470" y="86"><tspan class="lb">Tasks: </tspan><tspan class="w">6 total, </tspan><tspan class="g">5 running</tspan><tspan class="w">, </tspan><tspan class="r">1 zombie</tspan></text>
-    <text x="470" y="110"><tspan class="lb">Load average: </tspan><tspan class="w">always high</tspan></text>
-    <text x="470" y="134"><tspan class="lb">Uptime: </tspan><tspan class="w">since </tspan><tspan class="y">hello_world.c</tspan></text>
+    <text x="470" y="38"  class="lb">Host:</text>         <text x="600" y="38"  class="w">hirestar.io</text>
+    <text x="470" y="62"  class="lb">User:</text>         <text x="600" y="62"  class="w">ayush · SDE-1</text>
+    <text x="470" y="86"  class="lb">Tasks:</text>        <text x="600" y="86"  class="g">5 running</text><text x="690" y="86" class="m">/</text><text x="706" y="86" class="r">1 zombie</text>
+    <text x="470" y="110" class="lb">Load avg:</text>     <text x="600" y="110" class="w">always high</text>
+    <text x="470" y="134" class="lb">Uptime:</text>       <text x="600" y="134" class="w">since</text><text x="652" y="134" class="y">hello_world.c</text>
   </g>
 
-  <!-- table header -->
+  <!-- table header (same column x as rows) -->
   <rect x="14" y="156" width="832" height="22" fill="#00F0FF"/>
-  <text x="24" y="172" class="t hd" xml:space="preserve">  PID USER    S  CPU%  COMMAND</text>
+  <g class="t hd">
+    <text x="74"  y="172" text-anchor="end">PID</text>
+    <text x="94"  y="172">USER</text>
+    <text x="164" y="172">S</text>
+    <text x="236" y="172" text-anchor="end">CPU%</text>
+    <text x="262" y="172">COMMAND</text>
+  </g>
 
   <!-- moving selection highlight -->
   <rect x="14" y="181" width="832" height="22" fill="#00F0FF" fill-opacity="0.15">
     <animate attributeName="y" values="181;205;229;253;277;301" dur="6s" calcMode="discrete" repeatCount="indefinite"/>
   </rect>
 
-  <g class="t" xml:space="preserve">
-    <text x="24" y="197"><tspan class="m"> 1337 </tspan><tspan class="w">ayush   </tspan><tspan class="g">R</tspan><tspan class="w">  42.0  </tspan><tspan class="w">node server.js --port=5000</tspan></text>
-    <text x="24" y="221"><tspan class="m"> 3000 </tspan><tspan class="w">ayush   </tspan><tspan class="g">R</tspan><tspan class="w">  31.4  </tspan><tspan class="w">npm run dev  </tspan><tspan class="m"># react frontend</tspan></text>
-    <text x="24" y="245"><tspan class="m"> 4040 </tspan><tspan class="w">ayush   </tspan><tspan class="g">R</tspan><tspan class="w">  27.3  </tspan><tspan class="w">jenkins pipeline --stage=deploy</tspan></text>
-    <text x="24" y="269"><tspan class="m"> 6443 </tspan><tspan class="w">ayush   </tspan><tspan class="g">R</tspan><tspan class="w">  19.9  </tspan><tspan class="w">kubectl rollout status deploy/app</tspan></text>
-    <text x="24" y="293"><tspan class="m"> 9000 </tspan><tspan class="w">ayush   </tspan><tspan class="y">S</tspan><tspan class="w">  12.5  </tspan><tspan class="w">aws learn --services=all  </tspan><tspan class="m"># in progress</tspan></text>
-    <text x="24" y="317"><tspan class="m"> 0404 </tspan><tspan class="w">ayush   </tspan><tspan class="r">Z</tspan><tspan class="w">   0.0  </tspan><tspan class="m">sleep  # zombie process, never actually runs</tspan></text>
+  <!-- rows -->
+  <g class="t">
+    <text x="74" y="197" class="m" text-anchor="end">1337</text><text x="94" y="197" class="w">ayush</text><text x="164" y="197" class="g">R</text><text x="236" y="197" class="w" text-anchor="end">42.0</text><text x="262" y="197" class="w">node server.js --port=5000</text>
+    <text x="74" y="221" class="m" text-anchor="end">3000</text><text x="94" y="221" class="w">ayush</text><text x="164" y="221" class="g">R</text><text x="236" y="221" class="w" text-anchor="end">31.4</text><text x="262" y="221" class="w">npm run dev</text><text x="372" y="221" class="m"># react frontend</text>
+    <text x="74" y="245" class="m" text-anchor="end">4040</text><text x="94" y="245" class="w">ayush</text><text x="164" y="245" class="g">R</text><text x="236" y="245" class="w" text-anchor="end">27.3</text><text x="262" y="245" class="w">jenkins pipeline --stage=deploy</text>
+    <text x="74" y="269" class="m" text-anchor="end">6443</text><text x="94" y="269" class="w">ayush</text><text x="164" y="269" class="g">R</text><text x="236" y="269" class="w" text-anchor="end">19.9</text><text x="262" y="269" class="w">kubectl rollout status deploy/app</text>
+    <text x="74" y="293" class="m" text-anchor="end">9000</text><text x="94" y="293" class="w">ayush</text><text x="164" y="293" class="y">S</text><text x="236" y="293" class="w" text-anchor="end">12.5</text><text x="262" y="293" class="w">aws learn --services=all</text><text x="466" y="293" class="m"># in progress</text>
+    <text x="74" y="317" class="m" text-anchor="end">0404</text><text x="94" y="317" class="w">ayush</text><text x="164" y="317" class="r">Z</text><text x="236" y="317" class="w" text-anchor="end">0.0</text><text x="262" y="317" class="m">sleep</text><text x="320" y="317" class="m"># zombie process, never actually runs</text>
   </g>
 
   <!-- function keys -->
   <g class="t">
-    <rect x="14"  y="342" width="26" height="20" fill="#00F0FF"/><text x="18"  y="357" class="fk">F1</text><text x="44"  y="357" class="w">Help</text>
-    <rect x="100" y="342" width="26" height="20" fill="#00F0FF"/><text x="104" y="357" class="fk">F2</text><text x="130" y="357" class="w">Hire</text>
-    <rect x="186" y="342" width="26" height="20" fill="#00F0FF"/><text x="190" y="357" class="fk">F3</text><text x="216" y="357" class="w">Collab</text>
-    <rect x="290" y="342" width="26" height="20" fill="#00F0FF"/><text x="294" y="357" class="fk">F5</text><text x="320" y="357" class="w">Deploy</text>
-    <rect x="394" y="342" width="26" height="20" fill="#00F0FF"/><text x="398" y="357" class="fk">F9</text><text x="424" y="357" class="w">Kill bugs</text>
-    <rect x="522" y="342" width="34" height="20" fill="#00F0FF"/><text x="526" y="357" class="fk">F10</text><text x="560" y="357" class="w">Quit</text><text x="600" y="357" class="m">(not an option)</text>
+    <rect x="14"  y="342" width="26" height="20" fill="#00F0FF"/><text x="18"  y="357" class="hd">F1</text><text x="46"  y="357" class="w">Help</text>
+    <rect x="100" y="342" width="26" height="20" fill="#00F0FF"/><text x="104" y="357" class="hd">F2</text><text x="132" y="357" class="w">Hire</text>
+    <rect x="186" y="342" width="26" height="20" fill="#00F0FF"/><text x="190" y="357" class="hd">F3</text><text x="218" y="357" class="w">Collab</text>
+    <rect x="290" y="342" width="26" height="20" fill="#00F0FF"/><text x="294" y="357" class="hd">F5</text><text x="322" y="357" class="w">Deploy</text>
+    <rect x="394" y="342" width="26" height="20" fill="#00F0FF"/><text x="398" y="357" class="hd">F9</text><text x="426" y="357" class="w">Kill bugs</text>
+    <rect x="522" y="342" width="34" height="20" fill="#00F0FF"/><text x="526" y="357" class="hd">F10</text><text x="562" y="357" class="w">Quit</text><text x="604" y="357" class="m">(not an option)</text>
   </g>
 </svg>

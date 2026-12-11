@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="240" viewBox="0 0 860 240">
+  <style>
+    .m  { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace; }
+    .nm { font-size: 14px; font-weight: 700; fill: #E6EDF3; }
+    .cm { font-size: 11px; fill: #8B949E; }
+    .hd { font-size: 14px; fill: #E6EDF3; font-weight: 700; }
+    .mt { font-size: 12px; fill: #8B949E; }
+  </style>
+  <rect x="1" y="1" width="858" height="238" rx="12" fill="#0D1117" stroke="#00F0FF" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <!-- header -->
+  <rect x="1" y="1" width="858" height="54" rx="12" fill="#161B22"/>
+  <rect x="1" y="40" width="858" height="15" fill="#161B22"/>
+  <line x1="1" y1="55" x2="859" y2="55" stroke="#30363D"/>
+  <g class="m">
+    <circle cx="28" cy="28" r="7" fill="#D29922"><animate attributeName="fill" values="#D29922;#3FB950" keyTimes="0;0.7909" calcMode="discrete" dur="11s" repeatCount="indefinite"/></circle>
+    <text x="44" y="33" class="hd">ship-to-prod</text>
+    <text x="160" y="33" class="mt">#1337</text>
+    <rect x="212" y="18" width="52" height="20" rx="10" fill="#00F0FF" fill-opacity="0.12" stroke="#00F0FF" stroke-opacity="0.5"/>
+    <text x="238" y="32" class="mt" text-anchor="middle" fill="#00F0FF" style="fill:#00F0FF">main</text>
+    <text x="836" y="33" class="mt" text-anchor="end">Jenkins &#183; triggered by @TRONxLegend &#183; git push</text>
+  </g>
+
+  <!-- node 0 : checkout -->
+  <rect x="30" y="96" width="116" height="64" rx="8" fill="#161B22" stroke="#30363D"/>
+  <rect x="30" y="96" width="116" height="64" rx="8" fill="none" stroke="#D29922" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.0545;0.1545" calcMode="discrete" dur="11s" repeatCount="indefinite"/></rect>
+  <rect x="30" y="96" width="116" height="64" rx="8" fill="#3FB950" fill-opacity="0.06" stroke="#3FB950" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.1545" calcMode="discrete" dur="11s" repeatCount="indefinite"/></rect>
+  <circle cx="52" cy="118" r="8" fill="none" stroke="#484F58" stroke-width="2"><animate attributeName="opacity" values="1;0" keyTimes="0;0.0545" calcMode="discrete" dur="11s" repeatCount="indefinite"/></circle>
+  <g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.0545;0.1545" calcMode="discrete" dur="11s" repeatCount="indefinite"/>
+    <circle cx="52" cy="118" r="8" fill="none" stroke="#D29922" stroke-width="2.2" stroke-dasharray="30 21" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0 52 118" to="360 52 118" dur="0.8s" repeatCount="indefinite"/></circle>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.1545" calcMode="discrete" dur="11s" repeatCount="indefinite"/>
+    <circle cx="52" cy="118" r="9" fill="#3FB950"/>
+    <path d="M48 118 L51 121 L56 115" fill="none" stroke="#0D1117" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="68" y="123" class="m nm">checkout</text>
+  <text x="42" y="146" class="m cm">git clone</text>
+  <line x1="146" y1="128" x2="166" y2="128" stroke="#30363D" stroke-width="2"/>
+  <line x1="146" y1="128" x2="166" y2="128" stroke="#00F0FF" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.1545" calcMode="discrete" dur="11s" repeatCount="indefinite"/></line>
+
+  <!-- node 1 : lint -->
+  <rect x="166" y="96" width="116" height="64" rx="8" fill="#161B22" stroke="#30363D"/>
+  <rect x="166" y="96" width="116" height="64" rx="8" fill="none" stroke="#D29922" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.1818;0.2818" calcMode="discrete" dur="11s" repeatCount="indefinite"/></rect>
+  <rect x="166" y="96" width="116" height="64" rx="8" fill="#3FB950" fill-opacity="0.06" stroke="#3FB950" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.2818" calcMode="discrete" dur="11s" repeatCount="indefinite"/></rect>
+  <circle cx="188" cy="118" r="8" fill="none" stroke="#484F58" stroke-width="2"><animate attributeName="opacity" values="1;0" keyTimes="0;0.1818" calcMode="discrete" dur="11s" repeatCount="indefinite"/></circle>
+  <g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.1818;0.2818" calcMode="discrete" dur="11s" repeatCount="indefinite"/>
+    <circle cx="188" cy="118" r="8" fill="none" stroke="#D29922" stroke-width="2.2" stroke-dasharray="30 21" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0 188 118" to="360 188 118" dur="0.8s" repeatCount="indefinite"/></circle>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.2818" calcMode="discrete" dur="11s" repeatCount="indefinite"/>
+    <circle cx="188" cy="118" r="9" fill="#3FB950"/>
+    <path d="M184 118 L187 121 L192 115" fill="none" stroke="#0D1117" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="204" y="123" class="m nm">lint</text>
+  <text x="178" y="146" class="m cm">npm run lint</text>
+  <line x1="282" y1="128" x2="302" y2="128" stroke="#30363D" stroke-width="2"/>
+  <line x1="282" y1="128" x2="302" y2="128" stroke="#00F0FF" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.2818" calcMode="discrete" dur="11s" repeatCount="indefinite"/></line>
+
+  <!-- node 2 : test -->
+  <rect x="302" y="96" width="116" height="64" rx="8" fill="#161B22" stroke="#30363D"/>
+  <rect x="302" y="96" width="116" height="64" rx="8" fill="none" stroke="#D29922" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.3091;0.4091" calcMode="discrete" dur="11s" repeatCount="indefinite"/></rect>
+  <rect x="302" y="96" width="116" height="64" rx="8" fill="#3FB950" fill-opacity="0.06" stroke="#3FB950" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.4091" calcMode="discrete" dur="11s" repeatCount="indefinite"/></rect>
+  <circle cx="324" cy="118" r="8" fill="none" stroke="#484F58" stroke-width="2"><animate attributeName="opacity" values="1;0" keyTimes="0;0.3091" calcMode="discrete" dur="11s" repeatCount="indefinite"/></circle>
+  <g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.3091;0.4091" calcMode="discrete" dur="11s" repeatCount="indefinite"/>
+    <circle cx="324" cy="118" r="8" fill="none" stroke="#D29922" stroke-width="2.2" stroke-dasharray="30 21" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0 324 118" to="360 324 118" dur="0.8s" repeatCount="indefinite"/></circle>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.4091" calcMode="discrete" dur="11s" repeatCount="indefinite"/>
+    <circle cx="324" cy="118" r="9" fill="#3FB950"/>
+    <path d="M320 118 L323 121 L328 115" fill="none" stroke="#0D1117" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="340" y="123" class="m nm">test</text>
+  <text x="314" y="146" class="m cm">npm test</text>
+  <line x1="418" y1="128" x2="438" y2="128" stroke="#30363D" stroke-width="2"/>
+  <line x1="418" y1="128" x2="438" y2="128" stroke="#00F0FF" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.4091" calcMode="discrete" dur="11s" repeatCount="indefinite"/></line>
+
+  <!-- node 3 : build -->
+  <rect x="438" y="96" width="116" height="64" rx="8" fill="#161B22" stroke="#30363D"/>
+  <rect x="438" y="96" width="116" height="64" rx="8" fill="none" stroke="#D29922" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.4364;0.5364" calcMode="discrete" dur="11s" repeatCount="indefinite"/></rect>
+  <rect x="438" y="96" width="116" height="64" rx="8" fill="#3FB950" fill-opacity="0.06" stroke="#3FB950" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.5364" calcMode="discrete" dur="11s" repeatCount="indefinite"/></rect>
+  <circle cx="460" cy="118" r="8" fill="none" stroke="#484F58" stroke-width="2"><animate attributeName="opacity" values="1;0" keyTimes="0;0.4364" calcMode="discrete" dur="11s" repeatCount="indefinite"/></circle>
+  <g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.4364;0.5364" calcMode="discrete" dur="11s" repeatCount="indefinite"/>
+    <circle cx="460" cy="118" r="8" fill="none" stroke="#D29922" stroke-width="2.2" stroke-dasharray="30 21" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0 460 118" to="360 460 118" dur="0.8s" repeatCount="indefinite"/></circle>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.5364" calcMode="discrete" dur="11s" repeatCount="indefinite"/>
+    <circle cx="460" cy="118" r="9" fill="#3FB950"/>
+    <path d="M456 118 L459 121 L464 115" fill="none" stroke="#0D1117" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="476" y="123" class="m nm">build</text>
+  <text x="450" y="146" class="m cm">npm run build</text>
+  <line x1="554" y1="128" x2="574" y2="128" stroke="#30363D" stroke-width="2"/>
+  <line x1="554" y1="128" x2="574" y2="128" stroke="#00F0FF" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.5364" calcMode="discrete" dur="11s" repeatCount="indefinite"/></line>
+
+  <!-- node 4 : docker -->
+  <rect x="574" y="96" width="116" height="64" rx="8" fill="#161B22" stroke="#30363D"/>
+  <rect x="574" y="96" width="116" height="64" rx="8" fill="none" stroke="#D29922" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5636;0.6636" calcMode="discrete" dur="11s" repeatCount="indefinite"/></rect>
+  <rect x="574" y="96" width="116" height="64" rx="8" fill="#3FB950" fill-opacity="0.06" stroke="#3FB950" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.6636" calcMode="discrete" dur="11s" repeatCount="indefinite"/></rect>
+  <circle cx="596" cy="118" r="8" fill="none" stroke="#484F58" stroke-width="2"><animate attributeName="opacity" values="1;0" keyTimes="0;0.5636" calcMode="discrete" dur="11s" repeatCount="indefinite"/></circle>
+  <g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5636;0.6636" calcMode="discrete" dur="11s" repeatCount="indefinite"/>
+    <circle cx="596" cy="118" r="8" fill="none" stroke="#D29922" stroke-width="2.2" stroke-dasharray="30 21" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0 596 118" to="360 596 118" dur="0.8s" repeatCount="indefinite"/></circle>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.6636" calcMode="discrete" dur="11s" repeatCount="indefinite"/>
+    <circle cx="596" cy="118" r="9" fill="#3FB950"/>
+    <path d="M592 118 L595 121 L600 115" fill="none" stroke="#0D1117" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="612" y="123" class="m nm">docker</text>
+  <text x="586" y="146" class="m cm">docker push</text>
+  <line x1="690" y1="128" x2="710" y2="128" stroke="#30363D" stroke-width="2"/>
+  <line x1="690" y1="128" x2="710" y2="128" stroke="#00F0FF" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.6636" calcMode="discrete" dur="11s" repeatCount="indefinite"/></line>
+
+  <!-- node 5 : deploy -->
+  <rect x="710" y="96" width="116" height="64" rx="8" fill="#161B22" stroke="#30363D"/>
+  <rect x="710" y="96" width="116" height="64" rx="8" fill="none" stroke="#D29922" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.6909;0.7909" calcMode="discrete" dur="11s" repeatCount="indefinite"/></rect>
+  <rect x="710" y="96" width="116" height="64" rx="8" fill="#3FB950" fill-opacity="0.06" stroke="#3FB950" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.7909" calcMode="discrete" dur="11s" repeatCount="indefinite"/></rect>
+  <circle cx="732" cy="118" r="8" fill="none" stroke="#484F58" stroke-width="2"><animate attributeName="opacity" values="1;0" keyTimes="0;0.6909" calcMode="discrete" dur="11s" repeatCount="indefinite"/></circle>
+  <g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.6909;0.7909" calcMode="discrete" dur="11s" repeatCount="indefinite"/>
+    <circle cx="732" cy="118" r="8" fill="none" stroke="#D29922" stroke-width="2.2" stroke-dasharray="30 21" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0 732 118" to="360 732 118" dur="0.8s" repeatCount="indefinite"/></circle>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.7909" calcMode="discrete" dur="11s" repeatCount="indefinite"/>
+    <circle cx="732" cy="118" r="9" fill="#3FB950"/>
+    <path d="M728 118 L731 121 L736 115" fill="none" stroke="#0D1117" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="748" y="123" class="m nm">deploy</text>
+  <text x="722" y="146" class="m cm">kubectl apply</text>
+
+  <!-- footer status -->
+  <g class="m">
+    <text x="30" y="208" style="font-size:13px;fill:#D29922">&#9679; running pipeline&#8230;
+      <animate attributeName="opacity" values="1;0" keyTimes="0;0.7909" calcMode="discrete" dur="11s" repeatCount="indefinite"/></text>
+    <text x="30" y="208" style="font-size:13px;fill:#3FB950" opacity="0">&#10003; all checks passed  &#183;  deployed to production  &#183;  zero downtime
+      <animate attributeName="opacity" values="0;1" keyTimes="0;0.7909" calcMode="discrete" dur="11s" repeatCount="indefinite"/></text>
+  </g>
+</svg>
