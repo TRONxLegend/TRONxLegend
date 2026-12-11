@@ -1,34 +1,254 @@
-<h1 align="center">Hi 👋, I'm Ayush Singh</h1>
-<h3 align="center">A passionate frontend developer and devops engineer from India.With a keen interest in crafting user-friendly interfaces and optimizing development workflows, I'm dedicated to leveraging technology for innovation. I excel in collaborative environments, where I contribute expertise to deliver impactful results.</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tronxlegend&label=Profile%20views&color=0e75b6&style=flat" alt="tronxlegend"/> </p>
+<img src="./assets/terminal.svg" width="100%" alt="ayush terminal"/>
 
-<p align="left"> <a href="https://twitter.com/ayushsi91546905" target="blank"><img src="https://img.shields.io/twitter/follow/ayushsi91546905?logo=twitter&style=for-the-badge" alt="ayushsi91546905" /></a> </p>
+<img src="https://img.shields.io/badge/role-SDE--1-00F0FF?style=flat-square&labelColor=000000" />
+<a href="https://hirestar.io"><img src="https://img.shields.io/badge/%40-Hirestar.io-00F0FF?style=flat-square&labelColor=000000" /></a>
+<img src="https://img.shields.io/badge/stack-full-00F0FF?style=flat-square&labelColor=000000" />
+<img src="https://img.shields.io/badge/build-passing-3FB950?style=flat-square&labelColor=000000" />
+<img src="https://img.shields.io/badge/learning-AWS-FF9900?style=flat-square&labelColor=000000&logo=amazonaws&logoColor=FF9900" />
+<img src="https://komarev.com/ghpvc/?username=tronxlegend&label=views&color=00F0FF&style=flat-square&labelColor=000000" />
 
-- 🌱 I’m currently learning **AWS**
+</div>
 
-- 👨‍💻 All of my projects are available at [https://github.com/TRONxLegend](https://github.com/TRONxLegend)
+<br/>
 
-- 💬 Ask me about **Development,devops**
+> [!TIP]
+> **This README is a CLI.** Every command below is clickable. Click one to run it. ▸
 
-- 📫 How to reach me **ayush.singh.csbs22@ggits.net*
+```console
+$ ayush --help
 
-- Check out my Portfolio 👨🏻‍💻 - [https://tronxlegend.github.io/AYUSH-Portfolio/](https://tronxlegend.github.io/AYUSH-Portfolio/)
+Usage: ayush <command> [flags]
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/ayushsi91546905" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="ayushsi91546905" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/ayush-singh-993b87253?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/ayush-singh-993b87253?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" height="30" width="40" /></a>
-<a href="https://instagram.com/aayush__183" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="aayush__183" height="30" width="40" /></a>
-<a href="https://discord.gg/https://discord.com/invite/Aeb9PNnW" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="https://discord.com/invite/Aeb9PNnW" height="30" width="40" /></a>
-</p>
+Commands:
+  man         read the manual page
+  work        show current deployment
+  stack       list installed packages
+  ship        print the system architecture
+  hire        apply the Developer manifest
+  stats       fetch telemetry from GitHub
+  contact     open a connection
+```
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<details>
+<summary><code>$ man ayush</code></summary>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=tronxlegend&show_icons=true&locale=en&layout=compact" alt="tronxlegend" /></p>
+<br/>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tronxlegend&show_icons=true&locale=en" alt="tronxlegend" /></p>
+```man
+AYUSH(1)                       User Commands                       AYUSH(1)
 
+NAME
+       ayush - full stack developer, SDE-1 @ Hirestar.io
 
+SYNOPSIS
+       ayush [--frontend] [--backend] [--devops] [--cloud] <idea>
 
+DESCRIPTION
+       Takes an <idea> and returns a production-ready product.
+       Designs interfaces in Figma, builds them in React, wires them
+       to Node.js APIs and databases, then containerizes, tests and
+       deploys the whole thing through a CI/CD pipeline.
+
+       Works best in collaborative environments. Turns "works on my
+       machine" into "works everywhere".
+
+OPTIONS
+       --frontend     React, JavaScript, HTML5, CSS3, Figma
+       --backend      Node.js, PHP, C, C++
+       --database     MongoDB, MySQL, Firebase
+       --devops       Docker, Kubernetes, Jenkins, Linux, Git
+       --cloud        AWS (learning), GCP
+
+ENVIRONMENT
+       LOCATION=India
+       COFFEE=required
+
+BUGS
+       Occasionally refactors code that was already working.
+       Cannot stop at "good enough".
+
+SEE ALSO
+       portfolio(1), linkedin(1), hirestar.io(8)
+
+Ayush Singh                        2026                          AYUSH(1)
+```
+
+</details>
+
+<details>
+<summary><code>$ ayush work</code></summary>
+
+<br/>
+
+```console
+$ kubectl get pods -n career
+
+NAME                          READY   STATUS             RESTARTS   AGE
+sde-1-hirestar-io             1/1     Running            0          current
+fullstack-dev                 1/1     Running            0          always
+devops-pipeline               1/1     Running            0          always
+aws-learning                  0/1     ContainerCreating  0          now
+bug-free-code                 0/1     CrashLoopBackOff   ∞          forever
+```
+
+</details>
+
+<details>
+<summary><code>$ ayush stack</code></summary>
+
+<br/>
+
+```console
+$ npm ls --depth=0
+ayush@sde-1 ~/hirestar.io
+```
+
+<table>
+  <tr><td align="right"><code>├── frontend</code></td><td><img src="https://skillicons.dev/icons?i=react,js,html,css,figma&theme=dark" /></td></tr>
+  <tr><td align="right"><code>├── backend</code></td><td><img src="https://skillicons.dev/icons?i=nodejs,php,c,cpp&theme=dark" /></td></tr>
+  <tr><td align="right"><code>├── database</code></td><td><img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase&theme=dark" /></td></tr>
+  <tr><td align="right"><code>├── devops</code></td><td><img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,linux,git,github&theme=dark" /></td></tr>
+  <tr><td align="right"><code>├── cloud</code></td><td><img src="https://skillicons.dev/icons?i=aws,gcp&theme=dark" /></td></tr>
+  <tr><td align="right"><code>└── tooling</code></td><td><img src="https://skillicons.dev/icons?i=vscode,postman&theme=dark" /></td></tr>
+</table>
+
+</details>
+
+<details>
+<summary><code>$ ayush ship</code></summary>
+
+<br/>
+
+```mermaid
+flowchart LR
+    subgraph Client
+      UI[React UI]
+    end
+    subgraph Server
+      API[Node.js API]
+      PHP[PHP Services]
+    end
+    subgraph Data
+      M[(MongoDB)]
+      S[(MySQL)]
+      F[(Firebase)]
+    end
+    subgraph Pipeline
+      G[git push] --> J[Jenkins CI] --> D[Docker build] --> K[Kubernetes]
+    end
+    subgraph Cloud
+      AWS[AWS]
+      GCP[GCP]
+    end
+
+    UI -- REST --> API
+    UI -- REST --> PHP
+    API --> M
+    API --> F
+    PHP --> S
+    K --> AWS
+    K --> GCP
+
+    classDef box fill:#0D1117,stroke:#00F0FF,stroke-width:1.5px,color:#E6EDF3;
+    class UI,API,PHP,M,S,F,G,J,D,K,AWS,GCP box;
+```
+
+</details>
+
+<details>
+<summary><code>$ ayush hire --dry-run</code></summary>
+
+<br/>
+
+```yaml
+# developer.yaml  →  kubectl apply -f developer.yaml
+apiVersion: people/v1
+kind: Developer
+metadata:
+  name: ayush-singh
+  namespace: hirestar-io
+  labels:
+    role: full-stack
+    level: sde-1
+    handle: TRONxLegend
+spec:
+  replicas: 1                     # there's only one of me
+  image: ayush/fullstack:latest
+  resources:
+    requests:
+      coffee: "2 cups/day"
+    limits:
+      meetings: "1 hour/day"
+  skills:
+    frontend: [react, javascript, html, css, figma]
+    backend:  [nodejs, php, c, cpp]
+    data:     [mongodb, mysql, firebase]
+    devops:   [docker, kubernetes, jenkins, linux, git]
+    cloud:    [gcp, aws]
+  readinessProbe:
+    exec:
+      command: ["ask", "me", "about", "development", "or", "devops"]
+  restartPolicy: Always           # never gives up on a bug
+```
+
+</details>
+
+<details>
+<summary><code>$ ayush stats</code></summary>
+
+<br/>
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=tronxlegend&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00F0FF&icon_color=00F0FF&text_color=C9D1D9&ring_color=00F0FF&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=tronxlegend&layout=compact&hide_border=true&bg_color=0D1117&title_color=00F0FF&text_color=C9D1D9" />
+
+<img src="https://streak-stats.demolab.com?user=tronxlegend&hide_border=true&background=0D1117&ring=00F0FF&fire=00F0FF&currStreakLabel=00F0FF&sideLabels=00F0FF&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E&stroke=00F0FF" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=tronxlegend&bg_color=0D1117&color=00F0FF&line=00F0FF&point=FFFFFF&area=true&area_color=00F0FF&hide_border=true&custom_title=commit%20telemetry" width="100%"/>
+
+</div>
+
+</details>
+
+<details>
+<summary><code>$ ayush contact</code></summary>
+
+<br/>
+
+```console
+$ nc -v ayush 443
+Connection to ayush port 443 [tcp/https] succeeded!
+> always open to talk dev, devops & collaboration
+```
+
+<a href="https://tronxlegend.github.io/AYUSH-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=00F0FF" /></a>
+<a href="https://www.linkedin.com/in/ayush-singh-993b87253"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00F0FF" /></a>
+<a href="https://twitter.com/ayushsi91546905"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=00F0FF" /></a>
+<a href="https://instagram.com/aayush__183"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=00F0FF" /></a>
+<a href="https://discord.com/invite/Aeb9PNnW"><img src="https://img.shields.io/badge/Discord-000000?style=for-the-badge&logo=discord&logoColor=00F0FF" /></a>
+<a href="mailto:ayush.singh.csbs22@ggits.net"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=00F0FF" /></a>
+
+</details>
+
+<br/>
+
+### `$ top -u ayush`
+
+<img src="./assets/htop.svg" width="100%" alt="ayush process monitor"/>
+
+<br/>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TRONxLegend/TRONxLegend/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TRONxLegend/TRONxLegend/output/github-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/TRONxLegend/TRONxLegend/output/github-snake-dark.svg" />
+</picture>
+
+<sub><code>[Process completed with exit code 0]</code> — thanks for reading the source 👾</sub>
+
+</div>
